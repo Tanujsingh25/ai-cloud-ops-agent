@@ -90,5 +90,5 @@ User input:
         }
     )
 
-    return json.loads(response.json()["response"])
+    return json.loads(response.json()["response"].strip())
 
